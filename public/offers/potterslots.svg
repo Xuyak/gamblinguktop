@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 110" fill="none">
+  <defs>
+    <linearGradient id="ps_gold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffe07a"/>
+      <stop offset="50%" stop-color="#d49a2c"/>
+      <stop offset="100%" stop-color="#7a4f12"/>
+    </linearGradient>
+    <filter id="ps_shadow" x="-5%" y="-5%" width="110%" height="115%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+  <g filter="url(#ps_shadow)" font-family="'Cinzel','Times New Roman',serif" font-weight="900" letter-spacing="2">
+    <text x="190" y="50" text-anchor="middle" font-size="44" fill="url(#ps_gold)" stroke="#3a2308" stroke-width="1.5">POTTER</text>
+    <text x="190" y="92" text-anchor="middle" font-size="44" fill="url(#ps_gold)" stroke="#3a2308" stroke-width="1.5">SLOTS</text>
+  </g>
+  <g stroke="#d49a2c" stroke-width="2" fill="none" opacity="0.85">
+    <path d="M 30 70 L 80 70 M 80 70 L 70 60 M 80 70 L 70 80"/>
+    <path d="M 350 70 L 300 70 M 300 70 L 310 60 M 300 70 L 310 80"/>
+  </g>
+</svg>

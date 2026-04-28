@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 90" fill="none">
+  <defs>
+    <linearGradient id="sp_grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#cfd5e6"/>
+    </linearGradient>
+    <filter id="sp_shadow" x="-5%" y="-5%" width="110%" height="110%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <g filter="url(#sp_shadow)">
+    <text x="0" y="62" font-family="Impact, 'Arial Black', sans-serif" font-size="64" font-weight="900" font-style="italic" letter-spacing="-1" fill="url(#sp_grad)" stroke="#0c1530" stroke-width="2">SPINATHLON</text>
+  </g>
+  <rect x="0" y="74" width="6" height="8" fill="#ef4444"/>
+  <rect x="350" y="74" width="6" height="8" fill="#ef4444"/>
+</svg>

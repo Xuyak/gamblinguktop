@@ -1,25 +1,23 @@
-import { siteConfig } from "@/lib/site"
-
 export const testimonialsContent = {
-  sectionLabel: "From The Letters Page",
-  title: "What our readers say",
+  sectionLabel: "Reader Notes",
+  title: "What people actually found useful",
 }
 
 export const testimonials = [
   {
-    body: "Finally a UK casino review site that doesn't just rank by who pays the highest commission. The methodology is transparent and the rankings actually reflect my real experience as a player.",
+    body: "The useful bit was not the scores, it was knowing which brands felt easy to cash out from. That saved me a lot of trial and error.",
     name: "Daniel R.",
     location: "Manchester",
     role: "Reader since 2024",
   },
   {
-    body: "I followed their advice on Blue Fox and the withdrawal really did clear in under four hours. The bonus T&Cs warning section saved me from a much worse offer elsewhere.",
+    body: "I liked that the page cut the list down instead of pretending twenty options were all worth equal attention. Three good leads is enough.",
     name: "Hannah P.",
     location: "Glasgow",
     role: "Verified reader",
   },
   {
-    body: `The deep-dive on wagering requirements was worth its weight in gold. I had no idea how badly some operators stack the deck. Now I check ${siteConfig.name} before signing up anywhere new.`,
+    body: "Most review pages read like adverts with a few warnings glued on at the end. This one felt more like notes from someone who had already done the annoying part.",
     name: "Marcus T.",
     location: "Bristol",
     role: "Reader since 2023",

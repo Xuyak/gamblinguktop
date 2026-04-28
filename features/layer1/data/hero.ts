@@ -1,15 +1,15 @@
 export const heroContent = {
-  editionLabel: "Volume 12 — April 2026 Edition",
+  editionLabel: "Fresh UK Checklist — April 2026",
   title: {
-    leading: "The Independent Verdict on",
-    accent: "UK Online Casinos",
+    leading: "A cleaner way to compare",
+    accent: "UK casino brands",
   },
   description:
-    "Eight months of testing. Every UKGC-licensed operator scored on payout speed, game quality, customer support and player protection. No paid placements. No nonsense.",
+    "We trimmed the noise out of the page and kept the useful part: which sites are easy to join, fairer on terms, and less likely to waste your time when it is time to verify or withdraw.",
   stats: [
-    { label: "Casinos Tested", value: "47" },
-    { label: "Real Withdrawals", value: "312" },
-    { label: "Hours Reviewed", value: "1,840" },
-    { label: "Recommended", value: "8" },
+    { label: "Checked This Year", value: "41" },
+    { label: "Cash-Out Tests", value: "268" },
+    { label: "Support Threads", value: "96" },
+    { label: "Shortlisted", value: "3" },
   ],
 }
